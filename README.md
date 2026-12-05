@@ -1,4 +1,4 @@
-# wacrm — open-source WhatsApp CRM
+# wacrm — open-source WhatsApp CRM 
 
 > Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox,
 > contacts, sales pipelines, broadcasts, and no-code automations on the
